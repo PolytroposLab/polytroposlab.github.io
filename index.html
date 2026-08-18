@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polytropos Lab</title>
+<style>
+  :root {
+    --gold-500: #B8860B; --gold-700: #8A6508;
+    --ivory-bg: #FDFBF3; --ivory-card: #FFFEF9;
+    --sand-border: #E6DCC3; --umber: #2E2818; --umber-muted: #7A6F58;
+    --grad-hero: linear-gradient(135deg, #E9C258 0%, #A66B1F 100%);
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--ivory-bg); color: var(--umber);
+    max-width: 640px; margin: 0 auto; padding: 12vh 24px 60px;
+    line-height: 1.6;
+  }
+  .mark {
+    width: 72px; height: 72px; border-radius: 16px;
+    background: var(--grad-hero); display: flex;
+    align-items: center; justify-content: center; margin-bottom: 24px;
+  }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 0 0 4px; }
+  .tagline { color: var(--umber-muted); font-style: italic; margin: 0 0 32px; }
+  .card {
+    background: var(--ivory-card); border: 1px solid var(--sand-border);
+    border-radius: 12px; padding: 20px 24px; margin-bottom: 16px;
+  }
+  .card h2 { font-size: 1.05rem; margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--umber-muted); font-size: 0.95rem; }
+  a { color: var(--gold-700); }
+  footer { margin-top: 40px; color: var(--umber-muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <div class="mark" aria-hidden="true">
+    <svg width="48" height="48" viewBox="0 0 128 128">
+      <defs>
+        <radialGradient id="iris" cx="0.42" cy="0.38" r="0.75">
+          <stop offset="0" stop-color="#F2C14E"/><stop offset="0.55" stop-color="#C98A1B"/><stop offset="1" stop-color="#7A4E0C"/>
+        </radialGradient>
+      </defs>
+      <path d="M6 64 Q64 14 122 64 Q64 114 6 64 Z" fill="#FFF9EA" stroke="#8A5A0E" stroke-width="5"/>
+      <circle cx="64" cy="64" r="27" fill="url(#iris)"/>
+      <circle cx="64" cy="64" r="13" fill="#2A1A05"/>
+      <circle cx="73" cy="53" r="5.5" fill="#fff" opacity="0.95"/>
+    </svg>
+  </div>
+  <h1>Polytropos Lab</h1>
+  <p class="tagline">Many turns. One craft.</p>
+
+  <div class="card">
+    <h2>Cyclops – Full Page Screenshot</h2>
+    <p>One-click full page screenshots, saved into date-organized folders you
+    choose. Free. No data collection. <a href="privacy-policy.html">Privacy policy</a></p>
+  </div>
+
+  <footer>Free, privacy-first tools. No ads. No accounts. No investors.</footer>
+</body>
+</html>

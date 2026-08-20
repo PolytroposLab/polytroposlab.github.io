@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Polytropos Lab — All Links</title>
-<meta name="description" content="Every harbor of Polytropos Lab: tools, YouTube, X, Instagram, Reddit, Patreon.">
+<meta name="description" content="Every harbor of Polytropos Lab: the workshop film, tools, YouTube, X, Instagram, Reddit, Patreon.">
 <link rel="icon" type="image/png" href="emblem.png">
 <style>
   * { margin:0; box-sizing:border-box; }
   html, body { min-height:100%; }
   body {
-    min-height:100vh; padding:44px 20px 56px;
+    min-height:100vh; padding:40px 20px 56px;
     background:#0c0703;
     font-family: Georgia, 'Times New Roman', serif; color:#FFF9EA;
-    display:flex; flex-direction:column; align-items:center; text-align:center;
+    display:flex; flex-direction:column; align-items:center;
     position:relative; overflow-x:hidden;
   }
   .bg {
@@ -25,26 +25,59 @@
     background: linear-gradient(to bottom,
       rgba(12,7,3,.55) 0%, rgba(12,7,3,.72) 45%, rgba(12,7,3,.9) 100%);
   }
+  .page {
+    width:100%; max-width:960px;
+    display:flex; flex-direction:column; align-items:center; gap:26px;
+  }
+  .film {
+    width:min(100%, 320px); border-radius:18px; overflow:hidden;
+    border:1px solid rgba(233,194,88,.45);
+    box-shadow: 0 14px 44px rgba(0,0,0,.55), 0 0 30px rgba(233,194,88,.12);
+    background:#000; line-height:0; position:relative;
+  }
+  .film video { width:100%; height:auto; display:block; }
+  .playbtn {
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    background:rgba(10,6,2,.25); border:0; cursor:pointer; padding:0;
+  }
+  .playbtn .ring {
+    width:96px; height:96px; border-radius:50%;
+    background:rgba(233,194,88,.94); color:#2A1A05;
+    display:flex; align-items:center; justify-content:center;
+    font-size:40px; padding-left:8px;
+    box-shadow: 0 0 0 0 rgba(233,194,88,.55);
+    animation: heartbeat 1.6s ease-out infinite;
+  }
+  @keyframes heartbeat {
+    0%   { transform:scale(1);    box-shadow: 0 0 0 0 rgba(233,194,88,.55); }
+    12%  { transform:scale(1.12); }
+    24%  { transform:scale(1);    }
+    36%  { transform:scale(1.08); }
+    50%  { transform:scale(1);    box-shadow: 0 0 0 26px rgba(233,194,88,0); }
+    100% { transform:scale(1);    box-shadow: 0 0 0 0 rgba(233,194,88,0); }
+  }
+  .playbtn.hidden { display:none; }
+  .col { display:flex; flex-direction:column; align-items:center; text-align:center; width:100%; }
   .avatar {
-    width:104px; height:104px; border-radius:50%;
+    width:100px; height:100px; border-radius:50%;
     border:3px solid rgba(233,194,88,.85);
     box-shadow: 0 0 34px rgba(233,194,88,.35), 0 8px 24px rgba(0,0,0,.6);
-    margin-bottom:16px;
+    margin-bottom:14px;
   }
-  h1 { font-size:1.85rem; letter-spacing:3px; font-weight:normal;
+  h1 { font-size:1.8rem; letter-spacing:3px; font-weight:normal;
        text-shadow:0 2px 18px rgba(0,0,0,.85); }
-  .tag { color:#E9C258; margin:9px 0 5px; font-style:italic;
+  .tag { color:#E9C258; margin:8px 0 4px; font-style:italic;
          text-shadow:0 2px 12px rgba(0,0,0,.85); }
-  .sub { color:#E4D6B4; font-size:.92rem; margin-bottom:30px;
+  .sub { color:#E4D6B4; font-size:.9rem; margin-bottom:26px;
          text-shadow:0 1px 10px rgba(0,0,0,.85); }
-  .links { width:min(100%, 400px); display:flex; flex-direction:column; gap:13px; }
+  .links { width:min(100%, 400px); display:flex; flex-direction:column; gap:12px; }
   a.btn {
     display:flex; align-items:center; gap:12px; padding:14px 16px;
     min-width:0; max-width:100%;
     background:rgba(20,12,5,.55);
     -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
     border:1px solid rgba(233,194,88,.4);
-    border-radius:15px; color:#FFF9EA; text-decoration:none; font-size:1.05rem;
+    border-radius:15px; color:#FFF9EA; text-decoration:none; font-size:1.02rem;
     box-shadow: 0 4px 18px rgba(0,0,0,.35);
     transition: background .15s, transform .1s, border-color .15s;
   }
@@ -52,10 +85,10 @@
     background:rgba(233,194,88,.18); border-color:rgba(233,194,88,.8);
     transform:translateY(-2px);
   }
-  a.btn .ico { font-size:1.25rem; width:30px; flex:none; text-align:center; }
+  a.btn .ico { font-size:1.2rem; width:30px; flex:none; text-align:center; }
   a.btn .label { flex:1; min-width:0; text-align:left; }
   a.btn small {
-    flex:none; color:#D9C89E; font-size:.74rem; max-width:38%;
+    flex:none; color:#D9C89E; font-size:.72rem; max-width:38%;
     white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
   }
   a.btn.primary {
@@ -64,25 +97,57 @@
   }
   a.btn.primary small { color:#4A2E06; }
   a.btn.primary:hover { transform:translateY(-2px); filter:brightness(1.06); }
-  footer { margin-top:36px; color:#B9A87F; font-size:.8rem;
+  footer { margin-top:34px; color:#B9A87F; font-size:.8rem; text-align:center;
            text-shadow:0 1px 8px rgba(0,0,0,.9); }
+
+  /* Desktop: film on the left, everything else on the right */
+  @media (min-width: 880px) {
+    .page { flex-direction:row; align-items:center; justify-content:center; gap:56px; }
+    .film { width:340px; flex:none; }
+    .col { width:auto; flex:none; }
+  }
 </style>
 </head>
 <body>
   <div class="bg"></div>
-  <img class="avatar" src="odysseus-avatar.jpg" alt="Odysseus — Polytropos Lab">
-  <h1>POLYTROPOS LAB</h1>
-  <div class="tag">Many turns. One craft.</div>
-  <div class="sub">Free, privacy-first tools — no accounts, no tracking.</div>
 
-  <nav class="links">
-    <a class="btn primary" href="https://polytroposlab.github.io"><span class="ico">⚒️</span><span class="label">The Workshop — all tools</span><small>website</small></a>
-    <a class="btn" href="https://www.youtube.com/@PolytroposLab"><span class="ico">▶️</span><span class="label">YouTube</span><small>@PolytroposLab</small></a>
-    <a class="btn" href="https://x.com/polytroposlab"><span class="ico">𝕏</span><span class="label">X / Twitter</span><small>@polytroposlab</small></a>
-    <a class="btn" href="https://instagram.com/polytroposlab"><span class="ico">📸</span><span class="label">Instagram</span><small>@polytroposlab</small></a>
-    <a class="btn" href="https://www.reddit.com/user/OdyseusKingOfIthaka/"><span class="ico">👽</span><span class="label">Reddit</span><small>u/OdyseusKingOfIthaka</small></a>
-    <a class="btn" href="https://www.patreon.com/PolytroposLab"><span class="ico">⛵</span><span class="label">Patreon — send fair winds</span><small>support</small></a>
-  </nav>
+  <div class="page">
+    <div class="film">
+      <video id="film" src="workshop-web.mp4" poster="workshop-poster.jpg"
+             playsinline preload="metadata"
+             aria-label="The Workshop — Polytropos Lab launch film"></video>
+      <button class="playbtn" id="playbtn" aria-label="Play the workshop film">
+        <span class="ring">▶</span>
+      </button>
+    </div>
+    <script>
+      (function () {
+        var v = document.getElementById('film');
+        var b = document.getElementById('playbtn');
+        b.addEventListener('click', function () {
+          b.classList.add('hidden');      // heartbeat gone for good
+          v.setAttribute('controls', ''); // controls appear once playing
+          v.play();
+        });
+      })();
+    </script>
+
+    <div class="col">
+      <img class="avatar" src="odysseus-avatar.jpg" alt="Odysseus — Polytropos Lab">
+      <h1>POLYTROPOS LAB</h1>
+      <div class="tag">Many turns. One craft.</div>
+      <div class="sub">Free, privacy-first tools — no accounts, no tracking.</div>
+
+      <nav class="links">
+        <a class="btn primary" href="https://polytroposlab.github.io"><span class="ico">⚒️</span><span class="label">The Workshop — all tools</span><small>website</small></a>
+        <a class="btn" href="https://www.youtube.com/@PolytroposLab"><span class="ico">▶️</span><span class="label">YouTube</span><small>@PolytroposLab</small></a>
+        <a class="btn" href="https://x.com/polytroposlab"><span class="ico">𝕏</span><span class="label">X / Twitter</span><small>@polytroposlab</small></a>
+        <a class="btn" href="https://instagram.com/polytroposlab"><span class="ico">📸</span><span class="label">Instagram</span><small>@polytroposlab</small></a>
+        <a class="btn" href="https://www.reddit.com/user/OdyseusKingOfIthaka/"><span class="ico">👽</span><span class="label">Reddit</span><small>u/OdyseusKingOfIthaka</small></a>
+        <a class="btn" href="https://www.patreon.com/PolytroposLab"><span class="ico">⛵</span><span class="label">Patreon — send fair winds</span><small>support</small></a>
+      </nav>
+    </div>
+  </div>
 
   <footer>Ithaca, spiritually · No cookies, no trackers ⛵</footer>
 </body>

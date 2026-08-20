@@ -8,38 +8,70 @@
 <link rel="icon" type="image/png" href="emblem.png">
 <style>
   * { margin:0; box-sizing:border-box; }
+  html, body { min-height:100%; }
   body {
-    min-height:100vh; padding:48px 20px 64px;
-    background: radial-gradient(ellipse 120% 70% at 50% 0%, #2a1a05 0%, #120b03 60%, #000 100%);
+    min-height:100vh; padding:44px 20px 56px;
+    background:#0c0703;
     font-family: Georgia, 'Times New Roman', serif; color:#FFF9EA;
     display:flex; flex-direction:column; align-items:center; text-align:center;
+    position:relative; overflow-x:hidden;
   }
-  .emblem { width:96px; height:96px; margin-bottom:20px;
-    filter: drop-shadow(0 0 28px rgba(233,194,88,.4)); }
-  h1 { font-size:1.9rem; letter-spacing:3px; font-weight:normal; }
-  .tag { color:#E9C258; margin:10px 0 6px; font-style:italic; }
-  .sub { color:#C9B98F; font-size:.92rem; margin-bottom:34px; }
-  .links { width:100%; max-width:420px; display:flex; flex-direction:column; gap:14px; }
+  .bg {
+    position:fixed; inset:0; z-index:-2;
+    background: url('links-bg.jpg') center 20% / cover no-repeat;
+  }
+  .bg::after {
+    content:''; position:absolute; inset:0;
+    background: linear-gradient(to bottom,
+      rgba(12,7,3,.55) 0%, rgba(12,7,3,.72) 45%, rgba(12,7,3,.9) 100%);
+  }
+  .avatar {
+    width:104px; height:104px; border-radius:50%;
+    border:3px solid rgba(233,194,88,.85);
+    box-shadow: 0 0 34px rgba(233,194,88,.35), 0 8px 24px rgba(0,0,0,.6);
+    margin-bottom:16px;
+  }
+  h1 { font-size:1.85rem; letter-spacing:3px; font-weight:normal;
+       text-shadow:0 2px 18px rgba(0,0,0,.85); }
+  .tag { color:#E9C258; margin:9px 0 5px; font-style:italic;
+         text-shadow:0 2px 12px rgba(0,0,0,.85); }
+  .sub { color:#E4D6B4; font-size:.92rem; margin-bottom:30px;
+         text-shadow:0 1px 10px rgba(0,0,0,.85); }
+  .links { width:100%; max-width:430px; display:flex; flex-direction:column; gap:13px; }
   a.btn {
     display:flex; align-items:center; gap:14px; padding:15px 20px;
-    background:rgba(255,249,234,.06); border:1px solid rgba(233,194,88,.35);
-    border-radius:14px; color:#FFF9EA; text-decoration:none; font-size:1.05rem;
-    transition: background .15s, transform .1s;
+    background:rgba(20,12,5,.55);
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border:1px solid rgba(233,194,88,.4);
+    border-radius:15px; color:#FFF9EA; text-decoration:none; font-size:1.05rem;
+    box-shadow: 0 4px 18px rgba(0,0,0,.35);
+    transition: background .15s, transform .1s, border-color .15s;
   }
-  a.btn:hover { background:rgba(233,194,88,.14); transform:translateY(-1px); }
+  a.btn:hover {
+    background:rgba(233,194,88,.18); border-color:rgba(233,194,88,.8);
+    transform:translateY(-2px);
+  }
   a.btn .ico { font-size:1.3rem; width:32px; text-align:center; }
-  a.btn small { margin-left:auto; color:#C9B98F; font-size:.78rem; }
-  footer { margin-top:40px; color:#8a7a58; font-size:.8rem; }
+  a.btn small { margin-left:auto; color:#D9C89E; font-size:.78rem; }
+  a.btn.primary {
+    background: linear-gradient(135deg, rgba(233,194,88,.92), rgba(166,107,31,.92));
+    color:#2A1A05; border-color:transparent; font-weight:bold;
+  }
+  a.btn.primary small { color:#4A2E06; }
+  a.btn.primary:hover { transform:translateY(-2px); filter:brightness(1.06); }
+  footer { margin-top:36px; color:#B9A87F; font-size:.8rem;
+           text-shadow:0 1px 8px rgba(0,0,0,.9); }
 </style>
 </head>
 <body>
-  <img class="emblem" src="emblem.png" alt="Polytropos Lab emblem">
+  <div class="bg"></div>
+  <img class="avatar" src="odysseus-avatar.jpg" alt="Odysseus — Polytropos Lab">
   <h1>POLYTROPOS LAB</h1>
   <div class="tag">Many turns. One craft.</div>
   <div class="sub">Free, privacy-first tools — no accounts, no tracking.</div>
 
   <nav class="links">
-    <a class="btn" href="https://polytroposlab.github.io"><span class="ico">⚒️</span> The Workshop — all tools <small>website</small></a>
+    <a class="btn primary" href="https://polytroposlab.github.io"><span class="ico">⚒️</span> The Workshop — all tools <small>website</small></a>
     <a class="btn" href="https://www.youtube.com/@PolytroposLab"><span class="ico">▶️</span> YouTube <small>@PolytroposLab</small></a>
     <a class="btn" href="https://x.com/polytroposlab"><span class="ico">𝕏</span> X / Twitter <small>@polytroposlab</small></a>
     <a class="btn" href="https://instagram.com/polytroposlab"><span class="ico">📸</span> Instagram <small>@polytroposlab</small></a>
@@ -47,6 +79,6 @@
     <a class="btn" href="https://www.patreon.com/PolytroposLab"><span class="ico">⛵</span> Patreon — send fair winds <small>support</small></a>
   </nav>
 
-  <footer>This page sets no cookies and runs no trackers. ⛵</footer>
+  <footer>Ithaca, spiritually · No cookies, no trackers ⛵</footer>
 </body>
 </html>

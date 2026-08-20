@@ -6,16 +6,23 @@
 <title>Polytropos Lab — All Links</title>
 <meta name="description" content="Every harbor of Polytropos Lab: the workshop film, tools, YouTube, X, Instagram, Reddit, Patreon.">
 <link rel="icon" type="image/png" href="emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap">
 <style>
   * { margin:0; box-sizing:border-box; }
   html, body { min-height:100%; }
   body {
-    min-height:100vh; padding:40px 20px 56px;
+    min-height:100vh; min-height:100dvh; padding:28px 20px;
     background:#0c0703;
-    font-family: Georgia, 'Times New Roman', serif; color:#FFF9EA;
+    font-family: 'Marcellus', Georgia, 'Times New Roman', serif; color:#FFF9EA;
     display:flex; flex-direction:column; align-items:center;
     position:relative; overflow-x:hidden;
   }
+  /* safe vertical centering: auto margins collapse gracefully when content
+     is taller than the viewport (no clipped top on mobile) */
+  .page { margin:auto 0; }
+  footer { margin:26px 0 6px; }
   .bg {
     position:fixed; inset:0; z-index:-2;
     background: url('links-bg.jpg') center 20% / cover no-repeat;
@@ -97,14 +104,31 @@
   }
   a.btn.primary small { color:#4A2E06; }
   a.btn.primary:hover { transform:translateY(-2px); filter:brightness(1.06); }
-  footer { margin-top:34px; color:#B9A87F; font-size:.8rem; text-align:center;
+  footer { color:#B9A87F; font-size:.8rem; text-align:center;
            text-shadow:0 1px 8px rgba(0,0,0,.9); }
+
+  /* Keyboard focus (design-system quality floor) */
+  a.btn:focus-visible, .playbtn:focus-visible {
+    outline:3px solid #E9C258; outline-offset:3px; border-radius:15px;
+  }
+
+  /* Reduced motion (quality floor) */
+  @media (prefers-reduced-motion: reduce) {
+    .playbtn .ring { animation:none; }
+    a.btn, a.btn:hover { transition:none; transform:none; }
+  }
+
+  /* Short viewports: keep everything on one screen */
+  @media (max-height: 760px) and (min-width: 880px) {
+    .film { width:280px; }
+    .avatar { width:84px; height:84px; }
+  }
 
   /* Desktop: film on the left, everything else on the right */
   @media (min-width: 880px) {
-    .page { flex-direction:row; align-items:center; justify-content:center; gap:56px; }
+    .page { flex-direction:row; align-items:center; justify-content:center; gap:64px; }
     .film { width:340px; flex:none; }
-    .col { width:auto; flex:none; }
+    .col { width:360px; flex:none; }
   }
 </style>
 </head>

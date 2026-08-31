@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Polytropos Lab — The Stoa &amp; Ship's Log</title>
+  <link>https://polytroposlab.github.io/</link>
+  <description>Free, privacy-first tools from a one-person workshop, and the thinking behind them. Many turns. One craft.</description>
+  <language>en</language>
+  <atom:link href="https://polytroposlab.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+
+  <item>
+    <title>The harbor, rebuilt</title>
+    <link>https://polytroposlab.github.io/log.html</link>
+    <guid isPermaLink="false">polytroposlab-log-2026-08-31-harbor-rebuilt</guid>
+    <pubDate>Mon, 31 Aug 2026 12:00:00 +0300</pubDate>
+    <description>The site catches up with the fleet: Ariadne joins the harbor and the chart, each tool carries its tale, and the workshop film plays at anchor on the home page.</description>
+  </item>
+
+  <item>
+    <title>Cyclops v2.2 — the quiet capture</title>
+    <link>https://polytroposlab.github.io/log.html</link>
+    <guid isPermaLink="false">polytroposlab-log-cyclops-2-2</guid>
+    <pubDate>Wed, 26 Aug 2026 12:00:00 +0300</pubDate>
+    <description>Silent mode: capture, save to your folder, copy to your clipboard — no tab opens. Alt+Shift+Q for a one-shot silent capture; a status strip replaces the badge codes.</description>
+  </item>
+
+  <item>
+    <title>Ariadne v1.0 — the thread holds</title>
+    <link>https://polytroposlab.github.io/ariadne.html</link>
+    <guid isPermaLink="false">polytroposlab-log-ariadne-1-0</guid>
+    <pubDate>Thu, 20 Aug 2026 12:00:00 +0300</pubDate>
+    <description>The lab's second tool reaches the Chrome Web Store: vertical tabs in a tree, never-lose session snapshots, eight save-for-later shelves, Ctrl+K search. Free, local, no account.</description>
+  </item>
+
+  <item>
+    <title>The harbor opens</title>
+    <link>https://polytroposlab.github.io/log.html</link>
+    <guid isPermaLink="false">polytroposlab-log-2026-08-18-harbor</guid>
+    <pubDate>Tue, 18 Aug 2026 12:00:00 +0300</pubDate>
+    <description>The lab's site goes up: a home port for the fleet, a chart of the voyage, and a porch for the philosophy. Built by hand, no build step, no analytics.</description>
+  </item>
+
+  <item>
+    <title>The Stoa: Why no analytics?</title>
+    <link>https://polytroposlab.github.io/stoa.html#why-no-analytics</link>
+    <guid isPermaLink="false">polytroposlab-stoa-why-no-analytics</guid>
+    <pubDate>Tue, 18 Aug 2026 11:00:00 +0300</pubDate>
+    <description>"Some things are within our power, and some are not." — Epictetus. What you do on your own machine is not within this lab's power, and it shouldn't be within its sight either.</description>
+  </item>
+
+  <item>
+    <title>The Stoa: Why is everything free?</title>
+    <link>https://polytroposlab.github.io/stoa.html#why-free</link>
+    <guid isPermaLink="false">polytroposlab-stoa-why-free</guid>
+    <pubDate>Tue, 18 Aug 2026 10:00:00 +0300</pubDate>
+    <description>"We should give as we would receive — cheerfully, quickly, and without hesitation." — Seneca. Giving cleanly is cheaper than metering, and it buys the one thing a one-person lab needs: trust.</description>
+  </item>
+
+  <item>
+    <title>The Stoa: Why state limitations plainly?</title>
+    <link>https://polytroposlab.github.io/stoa.html#why-honest-limits</link>
+    <guid isPermaLink="false">polytroposlab-stoa-why-honest-limits</guid>
+    <pubDate>Tue, 18 Aug 2026 09:00:00 +0300</pubDate>
+    <description>"If it is not right, do not do it; if it is not true, do not say it." — Marcus Aurelius. A limitation stated is a promise about everything not stated.</description>
+  </item>
+
+  <item>
+    <title>Cyclops v2.1 — the popup is gone</title>
+    <link>https://polytroposlab.github.io/log.html</link>
+    <guid isPermaLink="false">polytroposlab-log-cyclops-2-1</guid>
+    <pubDate>Fri, 14 Aug 2026 12:00:00 +0300</pubDate>
+    <description>One click now captures the whole page. Everything else moved into the icon's right-click menu.</description>
+  </item>
+</channel>
+</rss>

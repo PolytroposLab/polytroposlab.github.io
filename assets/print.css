@@ -1,0 +1,45 @@
+/* ============================================================
+   POLYTROPOS LAB — print.css (The Stoa, typeset for paper)
+   Loaded with media="print". Ink-friendly: ivory becomes
+   white, dusk becomes daylight, chrome disappears.
+   ============================================================ */
+
+body, body.dusk {
+  background: #ffffff !important;
+  color: #1a1508 !important;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12pt;
+  line-height: 1.55;
+}
+
+.nav, footer.site, .meander-progress, .sky-intro { display: none !important; }
+
+main { max-width: 100%; padding: 0; }
+
+h1, h2 {
+  color: #1a1508 !important;
+  font-family: "Cinzel", Georgia, serif;
+  page-break-after: avoid;
+}
+
+.hero { padding: 0 0 12pt; }
+.hero .lede { color: #4a3f28 !important; }
+
+.stoa-entry { page-break-inside: avoid; margin-bottom: 28pt; }
+
+.stoa-entry blockquote {
+  border-left: 2pt solid #8A6508;
+  color: #1a1508 !important;
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.stoa-entry blockquote footer { color: #6b5d3f !important; }
+
+a { color: #1a1508 !important; text-decoration: none; }
+
+/* show where external links point, in small type */
+main a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 8.5pt;
+  color: #6b5d3f;
+}

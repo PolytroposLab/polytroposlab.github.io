@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<!--
+      ____________
+     |  ________  |
+     | |  ____  | |     POLYTROPOS LAB
+     | | |__  | | |     Many turns. One craft.
+     | |____|_| | |
+     |__________| |     Built by hand — no build step,
+      ____________|     no analytics, no trackers.
+                        View freely.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariadne – Vertical Tabs &amp; Tab Manager | Polytropos Lab</title>
+<meta name="description" content="Ariadne shows your tabs as a tree, quietly snapshots your sessions so a crash costs nothing, and adds eight save-for-later shelves and Ctrl+K search. Free, local, no account.">
+<link rel="icon" type="image/png" href="assets/img/ariadne-128.png">
+<link rel="canonical" href="https://polytroposlab.github.io/ariadne.html">
+<meta property="og:title" content="Ariadne – Vertical Tabs &amp; Tab Manager">
+<meta property="og:description" content="Never lose the thread. Vertical tabs in a tree, never-lose session snapshots, 8 save-for-later shelves, Ctrl+K search. Free, local, no account.">
+<meta property="og:image" content="https://polytroposlab.github.io/assets/img/og-ariadne.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Ariadne – Vertical Tabs & Tab Manager",
+  "operatingSystem": "Chrome",
+  "applicationCategory": "BrowserApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://chromewebstore.google.com/detail/bdmmmfebngcaakohjnklkfkleglljjhj",
+  "author": { "@type": "Organization", "name": "Polytropos Lab", "url": "https://polytroposlab.github.io/" }
+}
+</script>
+</head>
+<body>
+
+<div class="meander-progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Site">
+  <a class="wordmark" href="index.html">
+    <img src="assets/img/emblem.png" alt="">
+    <span>Polytropos Lab</span>
+  </a>
+  <a class="navlink" href="index.html#fleet" aria-current="page">Tools</a>
+  <a class="navlink" href="voyage.html">The Voyage</a>
+  <a class="navlink" href="stoa.html">The Stoa</a>
+  <a class="navlink" href="log.html">Ship's Log</a>
+</nav>
+
+<main>
+  <header class="eye-hero">
+    <div class="clew-stage" aria-hidden="true">
+      <img src="assets/img/ariadne-128.png" alt="" width="88" height="88">
+      <!-- the thread, trailing out of the stage -->
+      <svg class="clew-thread" viewBox="0 0 132 60" aria-hidden="true">
+        <path d="M 56 0 C 40 18 84 22 70 38 C 60 49 92 50 100 60"
+              fill="none" stroke="#E9C258" stroke-width="2.2"
+              stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <h1 class="display" style="font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 0 0 4px;">Ariadne</h1>
+      <p class="tagline" style="font-style: italic; color: var(--text-muted); margin: 0 0 14px; font-size: 1.1rem;">Never lose the thread.</p>
+      <div class="card-actions">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/bdmmmfebngcaakohjnklkfkleglljjhj">Get Ariadne for Chrome</a>
+        <a class="btn secondary" href="https://github.com/PolytroposLab">View the lab</a>
+      </div>
+    </div>
+  </header>
+
+  <ul class="badges" aria-label="Facts">
+    <li>Free forever</li>
+    <li>No data collection</li>
+    <li>No account needed</li>
+    <li>Everything stays local</li>
+    <li>Manifest V3</li>
+  </ul>
+
+  <p class="lede" style="max-width: 620px; margin-top: 28px;">
+    A hundred tabs is a labyrinth. Ariadne is the thread back out: your tabs as
+    a tree in Chrome's side panel, quiet session snapshots so a crash costs
+    nothing, eight save-for-later shelves, and Ctrl+K search across every
+    window. Free. No data collection.
+  </p>
+
+  <figure class="shot-frame" style="margin-top: 26px;">
+    <img src="assets/img/ariadne-shot1.jpg" alt="Ariadne's side panel showing tabs as a tree, with a fine golden thread connecting parent tabs to their children">
+  </figure>
+
+  <div class="stats-strip" aria-label="By the numbers">
+    <div class="stat"><b>8</b><span>save-for-later shelves</span></div>
+    <div class="stat"><b>2</b><span>languages (EN &amp; TR)</span></div>
+    <div class="stat"><b>0</b><span>accounts required</span></div>
+    <div class="stat"><b>0</b><span>network requests</span></div>
+  </div>
+
+  <h2 class="section-title" id="how">How it works</h2>
+  <ol class="steps">
+    <li>
+      <h3>Open the panel</h3>
+      <p>Alt+A, or click the clew in your toolbar. Every tab appears under the
+      tab it was opened from — a tree, not a list, joined by a fine golden
+      thread.</p>
+    </li>
+    <li>
+      <h3>Lose nothing</h3>
+      <p>As you browse, Ariadne quietly snapshots your windows. Chrome crashed?
+      Power cut? Open the panel and walk it all back — every window, every
+      thread, one click.</p>
+    </li>
+    <li>
+      <h3>Shelve it for later</h3>
+      <p>Drop a tab on Read, Watch, Buy or five other shelves: the tab closes,
+      the intent stays. Ctrl+K finds it again — along with every open tab and
+      recently closed one.</p>
+    </li>
+  </ol>
+
+  <h2 class="section-title" id="features">What it does</h2>
+
+  <div class="feature-grid">
+    <div class="card">
+      <h3>A tree, not a list</h3>
+      <p>Pages you open from a search stay connected to it. Collapse a branch,
+      close a branch, drag to re-tie.</p>
+    </div>
+    <div class="card">
+      <h3>The golden thread</h3>
+      <p>A fine gold line runs from parent tab to child — the literal thread
+      through the labyrinth, visible the moment the panel opens.</p>
+    </div>
+    <div class="card">
+      <h3>Never-lose sessions</h3>
+      <p>Automatic snapshots while you browse, plus sessions you name on
+      purpose ("Monday research") and workspaces you save deliberately.</p>
+    </div>
+    <div class="card">
+      <h3>Eight shelves</h3>
+      <p>Read, Watch, Buy, Listen, Try, Learn, Plan, Apply. A shelved tab
+      closes; what you meant to do with it stays, searchable.</p>
+    </div>
+    <div class="card">
+      <h3>Search everything</h3>
+      <p>Ctrl+K in the panel, Alt+K from anywhere: fuzzy search across every
+      open window and recently closed tabs, jump with Enter.</p>
+    </div>
+    <div class="card">
+      <h3>Every window at once</h3>
+      <p>The window strip shows all your Chrome windows with live tab counts —
+      move between them, drag tabs across, merge duplicates.</p>
+    </div>
+    <div class="card">
+      <h3>Tab groups, respected</h3>
+      <p>Chrome's own tab groups appear in the tree with their names and
+      colors, and you can group tabs from the panel.</p>
+    </div>
+    <div class="card">
+      <h3>Undo, instantly</h3>
+      <p>Shelved the wrong tab? Closed the wrong branch? Undo brings it
+      straight back — no dialog asked you "are you sure" first.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" id="see-it">See it</h2>
+  <figure class="shot-frame" style="margin-top: 8px;">
+    <img src="assets/img/ariadne-shot2.jpg" alt="Ariadne restoring a session: windows and their tab trees coming back after a crash" loading="lazy">
+  </figure>
+
+  <h2 class="section-title">The tale</h2>
+  <figure class="tale">
+    <blockquote>
+      <p>When Theseus went down into the Labyrinth, Ariadne gave him a ball of
+      golden thread — the clew — so that however deep the maze wound, he could
+      always walk his way back. A browser with a hundred tabs is a labyrinth
+      of its own. This tool is the thread through it: every tab knows where it
+      came from, every session can be walked back, and nothing once opened is
+      ever truly lost.</p>
+    </blockquote>
+    <figcaption>— the Ship's Log, as the blind poet keeps it. <a href="log.html">Read the log</a>.</figcaption>
+  </figure>
+
+  <h2 class="section-title">The portrait</h2>
+  <figure class="portrait-frame" style="background: radial-gradient(ellipse at 50% 42%, #5C2331 0%, #33121B 55%, #1E0A10 100%); border-color: #7A4E0C;">
+    <!-- Fleet Portrait II: the clew in the labyrinth. Drawn, not generated. -->
+    <svg viewBox="0 0 400 260" width="100%" style="max-width: 460px;" role="img"
+         aria-label="A dark painting-like panel: a golden ball of thread resting in a wine-dark labyrinth, one strand trailing out through the corridor">
+      <defs>
+        <radialGradient id="clew-body" cx="38%" cy="32%" r="70%">
+          <stop offset="0%" stop-color="#F2C14E"/>
+          <stop offset="55%" stop-color="#C98A1B"/>
+          <stop offset="100%" stop-color="#7A4E0C"/>
+        </radialGradient>
+      </defs>
+      <!-- labyrinth walls, faint -->
+      <g fill="none" stroke="#7A4E0C" stroke-width="3" opacity="0.5">
+        <path d="M 30 40 L 370 40 L 370 220 L 30 220 L 30 78 L 332 78 L 332 182 L 68 182 L 68 116 L 294 116"/>
+      </g>
+      <!-- the clew -->
+      <circle cx="200" cy="149" r="34" fill="url(#clew-body)"/>
+      <g fill="none" stroke="#8A5A0E" stroke-width="2" opacity="0.85">
+        <path d="M 168 140 Q 200 118 232 142"/>
+        <path d="M 170 158 Q 202 136 231 160"/>
+        <path d="M 178 172 Q 205 152 227 170"/>
+        <path d="M 182 126 Q 173 148 184 168"/>
+      </g>
+      <ellipse cx="188" cy="132" rx="10" ry="6" fill="#FFF9EA" opacity="0.35"/>
+      <!-- the thread, walking back out -->
+      <path d="M 231 165 C 258 176 276 160 294 150 C 314 139 318 116 294 116"
+            fill="none" stroke="#E9C258" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="294" cy="116" r="2.6" fill="#E9C258"/>
+    </svg>
+    <figcaption>Fleet Portraits, II — the clew, in the wine-dark maze.</figcaption>
+  </figure>
+
+  <h2 class="section-title">Permissions, one by one</h2>
+  <p style="max-width: 620px;">Ariadne asks only for what tab management genuinely requires. Each
+  permission, and exactly why it exists:</p>
+  <table class="perm-table">
+    <tbody>
+      <tr>
+        <th scope="row"><code>tabs</code></th>
+        <td>The core function — reads tab titles and URLs, and moves, closes
+        and creates tabs to render and manage the tree.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>tabGroups</code></th>
+        <td>Shows Chrome's tab groups with their names and colors, and lets
+        you group tabs from the panel.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>sidePanel</code></th>
+        <td>The extension's main UI is a side panel.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>sessions</code></th>
+        <td>Lists and reopens recently closed tabs, and restores windows after
+        a crash — the never-lose feature.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>storage</code></th>
+        <td>Stores your preferences locally — theme and behavior options.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>favicon</code></th>
+        <td>Shows each tab's site icon from Chrome's own favicon cache. No
+        network requests are made for them.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>alarms</code></th>
+        <td>Schedules the periodic local session snapshots and snooze
+        wake-ups.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>notifications</code></th>
+        <td>Shows a local notification when a snoozed tab returns. Nothing is
+        sent anywhere.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="color: var(--text-muted); font-size: 0.92rem;">Nothing is collected or transmitted. Sessions, shelves and the archive
+  live only in your browser's local storage, on your device.
+  <a href="privacy.html">Full privacy policy</a>.</p>
+
+  <h2 class="section-title" id="known-limitations">Known limitations</h2>
+  <ul class="limitations" style="max-width: 640px; padding-left: 20px;">
+    <li>Chrome doesn't let extensions hide the horizontal tab strip — the tree
+    lives alongside it. That's a browser rule, not a bug.</li>
+    <li>Sessions, shelves and the archive live in your browser's local storage:
+    uninstalling the extension or clearing extension data clears them too.
+    Nothing is in any cloud — which is the point, but worth knowing.</li>
+    <li>Incognito windows are excluded unless you explicitly allow the
+    extension in incognito — Chrome's default, and a sensible one.</li>
+  </ul>
+
+  <h2 class="section-title" id="faq">Questions</h2>
+
+  <details class="faq">
+    <summary>How do I get vertical tabs in Chrome?</summary>
+    <p>Install Ariadne and press <strong>Alt+A</strong> (or click the clew in
+    your toolbar). Your tabs appear as a tree in Chrome's side panel — every
+    tab nested under the tab it was opened from.</p>
+  </details>
+  <details class="faq">
+    <summary>Can it hide Chrome's own tab strip at the top?</summary>
+    <p>No — Chrome doesn't allow extensions to hide the horizontal tab strip.
+    Ariadne gives you a better place to look instead. That's a browser rule,
+    and it's stated here rather than in fine print.</p>
+  </details>
+  <details class="faq">
+    <summary>What happens if Chrome crashes?</summary>
+    <p>Ariadne quietly snapshots your windows as you browse. After a crash or
+    power cut, open the panel and restore — every window and its tree come
+    back in one click. You can also name sessions and save workspaces on
+    purpose.</p>
+  </details>
+  <details class="faq">
+    <summary>What are the shelves?</summary>
+    <p>Eight save-for-later lists: Read, Watch, Buy, Listen, Try, Learn, Plan,
+    Apply. Drop a tab on one — the tab closes, the intent stays. Undo
+    instantly if you change your mind; search everything later with Ctrl+K.</p>
+  </details>
+  <details class="faq">
+    <summary>Where is my data stored? Does it sync?</summary>
+    <p>Everything — sessions, shelves, archive, preferences — lives in your
+    browser's local storage on your device. Nothing syncs to any server,
+    because there is no server. Ariadne makes no network requests at all.</p>
+  </details>
+  <details class="faq">
+    <summary>Does Ariadne collect any data?</summary>
+    <p>No. No account, no analytics, no tracking, no third-party services.
+    The <a href="privacy.html">privacy policy</a> says so in both English and
+    Turkish.</p>
+  </details>
+  <details class="faq">
+    <summary>Is it really free?</summary>
+    <p>Yes, fully — every feature, forever. If it's been useful you can send
+    some wind into the sails on
+    <a href="https://www.patreon.com/PolytroposLab">Patreon</a>; it unlocks
+    nothing but gratitude.</p>
+  </details>
+
+  <p style="margin-top: 48px;">
+    <a class="btn primary" href="https://chromewebstore.google.com/detail/bdmmmfebngcaakohjnklkfkleglljjhj">Get Ariadne for Chrome</a>
+  </p>
+
+  <nav class="page-nav" aria-label="On this page">
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#known-limitations">Limitations</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://chromewebstore.google.com/detail/bdmmmfebngcaakohjnklkfkleglljjhj">Chrome Web Store</a>
+  </nav>
+</main>
+
+<footer class="site">
+  <span>A <a href="index.html">Polytropos Lab</a> tool. <a href="privacy.html">Privacy</a></span>
+  <span class="night-link"><a href="night.html">for those sailing at night</a></span>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

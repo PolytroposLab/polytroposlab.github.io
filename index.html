@@ -1,64 +1,160 @@
 <!DOCTYPE html>
+<!--
+      ____________
+     |  ________  |
+     | |  ____  | |     POLYTROPOS LAB
+     | | |__  | | |     Many turns. One craft.
+     | |____|_| | |
+     |__________| |     Built by hand — no build step,
+      ____________|     no analytics, no trackers.
+                        View freely.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polytropos Lab</title>
-<style>
-  :root {
-    --gold-500: #B8860B; --gold-700: #8A6508;
-    --ivory-bg: #FDFBF3; --ivory-card: #FFFEF9;
-    --sand-border: #E6DCC3; --umber: #2E2818; --umber-muted: #7A6F58;
-    --grad-hero: linear-gradient(135deg, #E9C258 0%, #A66B1F 100%);
-  }
-  * { box-sizing: border-box; }
-  body {
-    font-family: "Segoe UI", system-ui, sans-serif;
-    background: var(--ivory-bg); color: var(--umber);
-    max-width: 640px; margin: 0 auto; padding: 12vh 24px 60px;
-    line-height: 1.6;
-  }
-  .mark {
-    width: 72px; height: 72px; border-radius: 16px;
-    background: var(--grad-hero); display: flex;
-    align-items: center; justify-content: center; margin-bottom: 24px;
-  }
-  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 0 0 4px; }
-  .tagline { color: var(--umber-muted); font-style: italic; margin: 0 0 32px; }
-  .card {
-    background: var(--ivory-card); border: 1px solid var(--sand-border);
-    border-radius: 12px; padding: 20px 24px; margin-bottom: 16px;
-  }
-  .card h2 { font-size: 1.05rem; margin: 0 0 6px; }
-  .card p { margin: 0; color: var(--umber-muted); font-size: 0.95rem; }
-  a { color: var(--gold-700); }
-  footer { margin-top: 40px; color: var(--umber-muted); font-size: 0.85rem; }
-</style>
+<title>Polytropos Lab — free, privacy-first tools</title>
+<meta name="description" content="Polytropos Lab is a one-person workshop shipping small, sharp, free tools. No ads, no accounts, no analytics. Many turns. One craft.">
+<link rel="icon" type="image/png" href="assets/img/emblem.png">
+<link rel="canonical" href="https://polytroposlab.github.io/">
+<meta property="og:title" content="Polytropos Lab">
+<meta property="og:description" content="Free, privacy-first tools from a one-person workshop. Many turns. One craft.">
+<meta property="og:image" content="https://polytroposlab.github.io/assets/img/og-home.png">
+<meta property="og:type" content="website">
+<link rel="alternate" type="application/rss+xml" title="Polytropos Lab — Stoa &amp; Ship's Log" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <div class="mark" aria-hidden="true">
-    <!-- Lab emblem: meander spiral — many turns, one craft. -->
-    <svg width="52" height="52" viewBox="0 0 150 150">
-      <path d="M 30 122 L 30 28 L 122 28 L 122 122 L 58 122 L 58 56 L 94 56 L 94 94 L 76 94"
-            fill="none" stroke="#FFF9EA" stroke-width="11"
-            stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-  </div>
-  <h1>Polytropos Lab</h1>
-  <p class="tagline">Many turns. One craft.</p>
 
-  <div class="card">
-    <h2>Cyclops – Full Page Screenshot</h2>
-    <p>One-click full page screenshots, saved into date-organized folders you
-    choose. Free. No data collection. <a href="privacy-policy.html">Privacy policy</a></p>
+<!-- Star-map opening: the emblem, first as a constellation. -->
+<div id="sky-intro" class="sky-intro" aria-hidden="true">
+  <svg viewBox="0 0 150 150"></svg>
+  <p class="skip-hint">click to come ashore</p>
+</div>
+
+<nav class="nav" aria-label="Site">
+  <a class="wordmark" href="index.html">
+    <img src="assets/img/emblem.png" alt="">
+    <span>Polytropos Lab</span>
+  </a>
+  <a class="navlink" href="index.html#fleet">Tools</a>
+  <a class="navlink" href="voyage.html">The Voyage</a>
+  <a class="navlink" href="stoa.html">The Stoa</a>
+  <a class="navlink" href="log.html">Ship's Log</a>
+</nav>
+
+<main>
+  <header class="hero">
+    <div class="mark" aria-hidden="true">
+      <svg width="56" height="56" viewBox="0 0 150 150" aria-hidden="true">
+        <path d="M 30 122 L 30 28 L 122 28 L 122 122 L 58 122 L 58 56 L 94 56 L 94 94 L 76 94"
+              fill="none" stroke="#FFF9EA" stroke-width="11"
+              stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h1 class="display">Polytropos Lab</h1>
+    <p class="tagline">Many turns. One craft.</p>
+    <p class="lede">A one-person workshop shipping small, sharp, free tools.
+    Each one does a single job well, runs on your device, and asks for nothing
+    back — no ads, no accounts, no analytics.</p>
+  </header>
+
+  <h2 class="section-title" id="fleet">The Fleet</h2>
+
+  <div class="fleet">
+    <article class="card">
+      <img class="product-icon" src="assets/img/cyclops-128.png" alt="Cyclops icon: a single eye on a gold square">
+      <div>
+        <h3>Cyclops – Full Page Screenshot</h3>
+        <p class="prod-tagline">One eye. The whole page.</p>
+        <p class="desc">Captures the entire page, the visible area, or a
+        selected region in one click, and saves it as PNG or PDF into
+        date-organized folders you choose. Runs entirely on your device.</p>
+        <div class="card-actions">
+          <a class="btn primary" href="https://chromewebstore.google.com/detail/kmiemmjpanjkghmpogodpjoondbkjeoj">Get Cyclops for Chrome</a>
+          <a class="btn secondary" href="cyclops.html">See how it works</a>
+        </div>
+      </div>
+    </article>
+    <article class="card">
+      <img class="product-icon" src="assets/img/ariadne-128.png" alt="Ariadne icon: a golden ball of thread with one strand trailing loose">
+      <div>
+        <h3>Ariadne – Vertical Tabs &amp; Tab Manager</h3>
+        <p class="prod-tagline">Never lose the thread.</p>
+        <p class="desc">Vertical tabs in a tree — every tab sits under the tab
+        it was opened from. Quiet session snapshots mean a crash costs nothing,
+        and eight save-for-later shelves keep the intent without keeping the
+        tab. Free, local, no account.</p>
+        <div class="card-actions">
+          <a class="btn primary" href="https://chromewebstore.google.com/detail/bdmmmfebngcaakohjnklkfkleglljjhj">Get Ariadne for Chrome</a>
+          <a class="btn secondary" href="ariadne.html">See how it works</a>
+        </div>
+      </div>
+    </article>
   </div>
 
-  <p style="margin-top:28px;font-size:0.95rem">
-    <a href="https://www.youtube.com/@PolytroposLab">YouTube</a> ·
-    <a href="https://www.patreon.com/PolytroposLab">Patreon</a> ·
+  <h2 class="section-title" id="workshop">The Workshop</h2>
+
+  <div class="workshop-grid">
+    <div>
+      <p style="max-width: 560px;">Polytropos Lab is one person and a workbench. The tools are
+      small on purpose: each does a single job well, and everything —
+      captures, sessions, settings, history — stays on your machine. Free
+      isn't a trial here and privacy isn't a tier; they're the point.</p>
+      <p style="max-width: 560px;">The workshop runs on Greek myth the way other shops run on
+      coffee. Every tool carries the name that explains it — one great eye
+      for whole pages, a golden thread for a hundred tabs — and blind Homer
+      writes every release into the <a href="log.html">Ship's Log</a>.</p>
+      <p style="max-width: 560px; color: var(--text-muted);">Who's sailing, and why everything is free:
+      <a href="voyage.html">The Voyage</a>. The thinking behind the decisions:
+      <a href="stoa.html">The Stoa</a>.</p>
+    </div>
+    <figure class="film-frame-wrap">
+      <div class="film-frame" id="workshop-film">
+        <a class="film-poster" href="https://www.youtube.com/watch?v=Ny-RTdt4Lo0"
+           aria-label="Play the workshop film on YouTube (1 minute)">
+          <img src="assets/img/workshop-poster.jpg" width="540" height="960"
+               alt="Still from the workshop film: an ancient Greek workshop in warm gold light" loading="lazy">
+          <span class="film-play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          </span>
+        </a>
+      </div>
+      <figcaption>The workshop film — one minute, at anchor.<br>
+      <span class="film-note">Pressing play loads the video from YouTube.</span></figcaption>
+    </figure>
+  </div>
+
+  <h2 class="section-title">The Oath</h2>
+  <ul class="principles" aria-label="The workshop oath">
+    <li>Free, always</li>
+    <li>No ads</li>
+    <li>No accounts</li>
+    <li>No analytics</li>
+    <li>No investors</li>
+    <li>Everything runs locally</li>
+  </ul>
+
+  <h2 class="section-title">Elsewhere</h2>
+  <p class="elsewhere">
+    <a href="https://www.youtube.com/@PolytroposLab">YouTube</a>
+    <a href="https://www.patreon.com/PolytroposLab">Patreon</a>
     <a href="https://github.com/PolytroposLab">GitHub</a>
   </p>
+  <p style="color: var(--text-muted); font-size: 0.92rem; max-width: 560px;">
+    If a tool has been useful and you feel like sending some wind into the
+    sails, support happens on <a href="https://www.patreon.com/PolytroposLab">Patreon</a>.
+    It unlocks nothing but gratitude.</p>
+</main>
 
-  <footer>Free, privacy-first tools. No ads. No accounts. No investors.</footer>
+<footer class="site">
+  <span>Polytropos Lab — free, privacy-first tools. <a href="privacy.html">Privacy</a> · <a href="now.html">At sea</a></span>
+  <span class="night-link"><a href="night.html">for those sailing at night</a></span>
+</footer>
+
+<script src="assets/site.js"></script>
 </body>
 </html>

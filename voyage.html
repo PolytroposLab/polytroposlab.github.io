@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<!--
+      ____________
+     |  ________  |
+     | |  ____  | |     POLYTROPOS LAB
+     | | |__  | | |     Many turns. One craft.
+     | |____|_| | |
+     |__________| |     Built by hand — no build step,
+      ____________|     no analytics, no trackers.
+                        View freely.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Voyage | Polytropos Lab</title>
+<meta name="description" content="Who is behind Polytropos Lab, why the tools are free, and the chart of everything shipped so far.">
+<link rel="icon" type="image/png" href="assets/img/emblem.png">
+<link rel="canonical" href="https://polytroposlab.github.io/voyage.html">
+<meta property="og:title" content="The Voyage — Polytropos Lab">
+<meta property="og:description" content="The chart of the lab: who's sailing, why everything is free, and every island reached so far.">
+<meta property="og:image" content="https://polytroposlab.github.io/assets/img/og-home.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="dusk">
+
+<div class="meander-progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Site">
+  <a class="wordmark" href="index.html">
+    <img src="assets/img/emblem.png" alt="">
+    <span>Polytropos Lab</span>
+  </a>
+  <a class="navlink" href="index.html#fleet">Tools</a>
+  <a class="navlink" href="voyage.html" aria-current="page">The Voyage</a>
+  <a class="navlink" href="stoa.html">The Stoa</a>
+  <a class="navlink" href="log.html">Ship's Log</a>
+</nav>
+
+<main>
+  <header class="hero" style="padding-top: 7vh;">
+    <p class="display" lang="grc" style="font-size: clamp(1.1rem, 3.4vw, 1.6rem); color: var(--link); margin: 0 0 10px; letter-spacing: 0.04em;">
+      ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον
+    </p>
+    <p style="color: var(--text-muted); font-style: italic; margin: 0 0 34px; max-width: 560px;">
+      "Sing to me, Muse, of the man of many turns." — the first line of the
+      Odyssey, and the word this workshop is named after.
+    </p>
+    <h1 class="display" style="font-size: clamp(1.8rem, 5vw, 2.6rem);">The Voyage</h1>
+  </header>
+
+  <p style="max-width: 620px;"><em>Polytropos</em> — many-turned, many-skilled, resourceful — is the
+  first word Homer reaches for to describe Odysseus. It is a good word for a
+  one-person workshop too: browser tools one month, a desktop utility the
+  next, perhaps a drawing, a film, a page of philosophy. Many turns of the
+  same hand.</p>
+
+  <p style="max-width: 620px;">The lab has no employees, no investors, and nothing to sell. Everything
+  it ships is free and runs on your device, because everyday tools should
+  respect the person using them — no surveillance, no rent-seeking, no dark
+  patterns. With nothing to sell but craft, craft is what gets sold: every
+  radius, every tracking value, every line of copy is chosen.</p>
+
+  <p style="max-width: 620px; color: var(--text-muted);">If a tool earns its keep, you can send wind into the sails on
+  <a href="https://www.patreon.com/PolytroposLab">Patreon</a> — a one-time
+  gift, named after the winds Aeolus bagged for Odysseus. It changes nothing
+  about what you get. Everyone gets everything.</p>
+
+  <h2 class="section-title">The chart</h2>
+  <p style="color: var(--text-muted); font-size: 0.95rem;">Every work shipped becomes an island. The chart grows as the voyage does.</p>
+
+  <figure class="chart-wrap">
+    <svg viewBox="0 0 800 460" role="img"
+         aria-label="A nautical chart in gold on dark: a dotted route from the harbor called The Lab to an island called Cyclops, then on to an island called Ariadne, with open sea beyond">
+      <defs>
+        <radialGradient id="sea" cx="50%" cy="40%" r="80%">
+          <stop offset="0%" stop-color="#241B08"/>
+          <stop offset="100%" stop-color="#140F05"/>
+        </radialGradient>
+        <radialGradient id="isle" cx="45%" cy="40%" r="65%">
+          <stop offset="0%" stop-color="#E9C258"/>
+          <stop offset="100%" stop-color="#A66B1F"/>
+        </radialGradient>
+      </defs>
+      <rect width="800" height="460" fill="url(#sea)"/>
+
+      <!-- meander border -->
+      <rect x="14" y="14" width="772" height="432" fill="none" stroke="#4A3B1E" stroke-width="1.5"/>
+      <rect x="22" y="22" width="756" height="416" fill="none" stroke="#4A3B1E" stroke-width="0.75"/>
+
+      <!-- faint parallels and meridians -->
+      <g stroke="#3A2E15" stroke-width="0.6" opacity="0.7">
+        <line x1="22" y1="130" x2="778" y2="130"/>
+        <line x1="22" y1="240" x2="778" y2="240"/>
+        <line x1="22" y1="350" x2="778" y2="350"/>
+        <line x1="200" y1="22" x2="200" y2="438"/>
+        <line x1="400" y1="22" x2="400" y2="438"/>
+        <line x1="600" y1="22" x2="600" y2="438"/>
+      </g>
+
+      <!-- compass rose -->
+      <g transform="translate(700 90)" stroke="#C98A1B" fill="#C98A1B">
+        <circle r="26" fill="none" stroke-width="1"/>
+        <path d="M 0 -24 L 5 0 L 0 24 L -5 0 Z" stroke="none"/>
+        <path d="M -24 0 L 0 5 L 24 0 L 0 -5 Z" stroke="none" opacity="0.55"/>
+        <circle r="3.5" stroke="none" fill="#FFF9EA"/>
+      </g>
+      <text x="700" y="140" text-anchor="middle" fill="#C0B28C"
+            font-family="Cinzel, Georgia, serif" font-size="11" letter-spacing="2">N</text>
+
+      <!-- the route -->
+      <path d="M 120 350 C 220 320 260 250 330 220 C 380 200 420 190 470 175"
+            fill="none" stroke="#E9C258" stroke-width="2"
+            stroke-dasharray="2 8" stroke-linecap="round"/>
+      <path d="M 584 208 C 610 226 622 258 634 284"
+            fill="none" stroke="#E9C258" stroke-width="2"
+            stroke-dasharray="2 8" stroke-linecap="round"/>
+
+      <!-- The Lab (harbor / origin) -->
+      <g>
+        <circle cx="120" cy="350" r="7" fill="#FFF9EA"/>
+        <circle cx="120" cy="350" r="12" fill="none" stroke="#E9C258" stroke-width="1.2"/>
+        <text x="120" y="386" text-anchor="middle" fill="#F3EBD5"
+              font-family="Cinzel, Georgia, serif" font-size="15" letter-spacing="1.5">THE LAB</text>
+        <text x="120" y="404" text-anchor="middle" fill="#C0B28C"
+              font-family="Segoe UI, sans-serif" font-size="11">the harbor · est. 2026</text>
+      </g>
+
+      <!-- Cyclops island -->
+      <g>
+        <path d="M 470 175 q 18 -26 44 -18 q 30 -14 48 6 q 26 2 20 26 q 8 22 -18 26 q -18 16 -42 8 q -30 6 -44 -14 q -16 -14 -8 -34 Z"
+              fill="url(#isle)" opacity="0.92"/>
+        <!-- the island's single eye -->
+        <path d="M 496 190 Q 516 174 536 190 Q 516 206 496 190 Z" fill="#FFF9EA"/>
+        <circle cx="516" cy="190" r="7" fill="#7A4E0C"/>
+        <circle cx="516" cy="190" r="3" fill="#2A1A05"/>
+        <text x="516" y="248" text-anchor="middle" fill="#F3EBD5"
+              font-family="Cinzel, Georgia, serif" font-size="16" letter-spacing="2">CYCLOPS</text>
+        <text x="516" y="266" text-anchor="middle" fill="#C0B28C"
+              font-family="Segoe UI, sans-serif" font-size="11">full page screenshot · reached August 2026</text>
+      </g>
+
+      <!-- Ariadne island -->
+      <g>
+        <path d="M 640 296 q 14 -22 38 -16 q 26 -10 42 6 q 20 4 14 24 q 6 18 -16 22 q -14 12 -34 6 q -26 4 -36 -12 q -14 -12 -8 -30 Z"
+              fill="url(#isle)" opacity="0.92"/>
+        <!-- the island's clew: a ball of thread, one strand trailing -->
+        <circle cx="678" cy="308" r="11" fill="#7A4E0C"/>
+        <g fill="none" stroke="#FFF9EA" stroke-width="1.4" opacity="0.9">
+          <path d="M 668 305 Q 678 298 688 306"/>
+          <path d="M 669 311 Q 679 304 687 312"/>
+        </g>
+        <path d="M 688 314 Q 702 320 710 312" fill="none" stroke="#FFF9EA"
+              stroke-width="1.4" stroke-linecap="round" opacity="0.9"/>
+        <text x="678" y="366" text-anchor="middle" fill="#F3EBD5"
+              font-family="Cinzel, Georgia, serif" font-size="16" letter-spacing="2">ARIADNE</text>
+        <text x="678" y="384" text-anchor="middle" fill="#C0B28C"
+              font-family="Segoe UI, sans-serif" font-size="11">vertical tabs · reached August 2026</text>
+      </g>
+
+      <!-- open sea note -->
+      <text x="270" y="95" text-anchor="middle" fill="#7A6448"
+            font-family="Cinzel, Georgia, serif" font-size="12" letter-spacing="3"
+            font-style="italic">OPEN SEA</text>
+      <text x="270" y="113" text-anchor="middle" fill="#5C4C33"
+            font-family="Segoe UI, sans-serif" font-size="10">uncharted</text>
+    </svg>
+  </figure>
+
+  <p style="color: var(--text-muted); font-size: 0.92rem;">Ports of call are recorded in the <a href="log.html">Ship's Log</a>;
+  what's being built right now is <a href="now.html">at sea</a>.</p>
+</main>
+
+<footer class="site">
+  <span>Polytropos Lab — free, privacy-first tools. <a href="privacy.html">Privacy</a></span>
+  <span class="night-link"><a href="night.html">for those sailing at night</a></span>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

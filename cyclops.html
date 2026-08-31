@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<!--
+      ____________
+     |  ________  |
+     | |  ____  | |     POLYTROPOS LAB
+     | | |__  | | |     Many turns. One craft.
+     | |____|_| | |
+     |__________| |     Built by hand — no build step,
+      ____________|     no analytics, no trackers.
+                        View freely.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyclops – Full Page Screenshot | Polytropos Lab</title>
+<meta name="description" content="Cyclops captures the entire page, the visible area, or a selected region in one click and saves it as PNG or PDF into date-organized folders. Free, no data collection.">
+<link rel="icon" type="image/png" href="assets/img/cyclops-128.png">
+<link rel="canonical" href="https://polytroposlab.github.io/cyclops.html">
+<meta property="og:title" content="Cyclops – Full Page Screenshot">
+<meta property="og:description" content="One eye. The whole page. One-click full-page screenshots, saved into date-organized folders you choose. Free. No data collection.">
+<meta property="og:image" content="https://polytroposlab.github.io/assets/img/og-cyclops.png">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Cyclops – Full Page Screenshot",
+  "operatingSystem": "Chrome",
+  "applicationCategory": "BrowserApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://chromewebstore.google.com/detail/kmiemmjpanjkghmpogodpjoondbkjeoj",
+  "author": { "@type": "Organization", "name": "Polytropos Lab", "url": "https://polytroposlab.github.io/" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<div class="meander-progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Site">
+  <a class="wordmark" href="index.html">
+    <img src="assets/img/emblem.png" alt="">
+    <span>Polytropos Lab</span>
+  </a>
+  <a class="navlink" href="index.html#fleet" aria-current="page">Tools</a>
+  <a class="navlink" href="voyage.html">The Voyage</a>
+  <a class="navlink" href="stoa.html">The Stoa</a>
+  <a class="navlink" href="log.html">Ship's Log</a>
+</nav>
+
+<main>
+  <header class="eye-hero">
+    <div class="eye-stage" aria-hidden="true">
+      <!-- The single eye. It watches the pointer. -->
+      <svg id="cyclops-eye" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="iris" cx="40%" cy="35%" r="65%">
+            <stop offset="0%" stop-color="#F2C14E"/>
+            <stop offset="55%" stop-color="#C98A1B"/>
+            <stop offset="100%" stop-color="#7A4E0C"/>
+          </radialGradient>
+          <clipPath id="sclera-clip">
+            <path d="M 8 50 Q 50 6 92 50 Q 50 94 8 50 Z"/>
+          </clipPath>
+        </defs>
+        <path d="M 8 50 Q 50 6 92 50 Q 50 94 8 50 Z" fill="#FFF9EA"/>
+        <g clip-path="url(#sclera-clip)">
+          <g class="eye-iris-group">
+            <circle cx="50" cy="50" r="21" fill="url(#iris)"/>
+            <circle cx="50" cy="50" r="9.5" fill="#2A1A05"/>
+            <circle cx="44" cy="43" r="3.4" fill="#FFFFFF" opacity="0.9"/>
+          </g>
+          <!-- eyelid for the single blink; scaleY animated from 0 -->
+          <path class="eye-lid" d="M 8 50 Q 50 6 92 50 Q 50 94 8 50 Z"
+                fill="#E9C258"
+                style="transform-origin: 50% 50%; transform: scaleY(0);"/>
+        </g>
+        <path d="M 8 50 Q 50 6 92 50 Q 50 94 8 50 Z"
+              fill="none" stroke="#7A4E0C" stroke-width="3"/>
+      </svg>
+    </div>
+    <div>
+      <h1 class="display" style="font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 0 0 4px;">Cyclops</h1>
+      <p class="tagline" style="font-style: italic; color: var(--text-muted); margin: 0 0 14px; font-size: 1.1rem;">One eye. The whole page.</p>
+      <div class="card-actions">
+        <a class="btn primary" href="https://chromewebstore.google.com/detail/kmiemmjpanjkghmpogodpjoondbkjeoj">Get Cyclops for Chrome</a>
+        <a class="btn secondary" href="https://github.com/PolytroposLab">View the lab</a>
+      </div>
+    </div>
+  </header>
+
+  <ul class="badges" aria-label="Facts">
+    <li>Free forever</li>
+    <li>No data collection</li>
+    <li>Works offline</li>
+    <li>Manifest V3</li>
+    <li>No account needed</li>
+  </ul>
+
+  <p class="lede" style="max-width: 620px; margin-top: 28px;">
+    Cyclops captures the entire page (scrolling), the visible area, or a
+    selected region in one click, and saves it as PNG or PDF into a folder you
+    chose — auto-organized into date subfolders. Free. No data collection.
+  </p>
+
+  <figure class="shot-frame" style="margin-top: 26px;">
+    <img src="assets/img/cyclops-shot1.png" alt="Cyclops save page showing a captured full-page screenshot with format options">
+  </figure>
+
+  <div class="stats-strip" aria-label="By the numbers">
+    <div class="stat"><b>3</b><span>capture modes</span></div>
+    <div class="stat"><b>5</b><span>export formats</span></div>
+    <div class="stat"><b>23</b><span>languages</span></div>
+    <div class="stat"><b>0</b><span>accounts required</span></div>
+    <div class="stat"><b>0</b><span>network requests</span></div>
+  </div>
+
+  <h2 class="section-title" id="how">How it works</h2>
+  <ol class="steps">
+    <li>
+      <h3>Click the eye</h3>
+      <p>One left click on the toolbar icon — or Alt+Shift+S. Right-click the
+      icon for Visible Area, Select Region, delay and Auto-copy.</p>
+    </li>
+    <li>
+      <h3>The page scrolls itself</h3>
+      <p>Cyclops scrolls top to bottom, stitches the frames into one image,
+      and hides sticky headers so they don't repeat.</p>
+    </li>
+    <li>
+      <h3>Saved, named, sorted</h3>
+      <p>The file lands in your folder under a date subfolder, named by site
+      and time. Annotate, copy to clipboard, or export as PDF right there.</p>
+    </li>
+  </ol>
+
+  <h2 class="section-title" id="features">What it does</h2>
+
+  <div class="feature-grid">
+    <div class="card">
+      <h3>One click, whole page</h3>
+      <p>A left click on the toolbar eye captures the full page instantly with
+      your saved settings — no popup in between.</p>
+    </div>
+    <div class="card">
+      <h3>Three capture modes</h3>
+      <p>Full Page (scrolling), Visible Area, and Select Region (drag) — all in
+      the icon's right-click menu, or on Alt+Shift+S / V / A.</p>
+    </div>
+    <div class="card">
+      <h3>Five formats</h3>
+      <p>PNG at device resolution, JPEG and WebP for smaller files, PDF as one
+      long page, or PDF A4 — print-ready and multi-page.</p>
+    </div>
+    <div class="card">
+      <h3>Files that organize themselves</h3>
+      <p>Pick a save folder once; captures land in date subfolders like
+      <code>2026-08-17/</code>, named <code>example.com_2026-08-17_14-30-25.png</code>.</p>
+    </div>
+    <div class="card">
+      <h3>Annotate before saving</h3>
+      <p>Pen, arrow, rectangle, four colors, undo — the saved file is updated
+      in place.</p>
+    </div>
+    <div class="card">
+      <h3>Clipboard, if you want it</h3>
+      <p>Copy any capture with one click, or turn on Auto-copy and every capture
+      lands on your clipboard the moment it's taken.</p>
+    </div>
+    <div class="card">
+      <h3>History, kept local</h3>
+      <p>Thumbnails of your last 30 captures, stored only on your device;
+      "Open" reads the real file back from your folder.</p>
+    </div>
+    <div class="card">
+      <h3>No repeated headers</h3>
+      <p>Sticky headers are hidden from the second frame on, so long captures
+      don't repeat them down the page.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title" id="see-it">See it</h2>
+  <figure class="shot-frame" style="margin-top: 8px;">
+    <img src="assets/img/cyclops-shot2.png" alt="Cyclops annotation tools: pen, arrow and rectangle drawn over a capture" loading="lazy">
+  </figure>
+
+  <h2 class="section-title">The tale</h2>
+  <figure class="tale">
+    <blockquote>
+      <p>In his cave the Cyclops needed no second eye: the one he had took in
+      the whole of whatever stood before it, top to bottom, at a single look.
+      So does this one. Where others squint at a page one screenful at a time,
+      the eye opens once — and the entire page, everything above the fold and
+      every scroll below it, is held whole.</p>
+    </blockquote>
+    <figcaption>— the Ship's Log, as the blind poet keeps it. <a href="log.html">Read the log</a>.</figcaption>
+  </figure>
+
+  <h2 class="section-title">The portrait</h2>
+  <figure class="portrait-frame">
+    <!-- Fleet Portrait I: the eye, by lamplight. Drawn, not generated. -->
+    <svg viewBox="0 0 400 260" width="100%" style="max-width: 460px;" role="img"
+         aria-label="A dark painting-like panel: a single golden eye lit as if by lamplight in a cave">
+      <defs>
+        <radialGradient id="cave-light" cx="50%" cy="46%" r="60%">
+          <stop offset="0%" stop-color="#5A3A0E"/>
+          <stop offset="45%" stop-color="#2A1B07"/>
+          <stop offset="100%" stop-color="#120C04"/>
+        </radialGradient>
+        <radialGradient id="p-iris" cx="42%" cy="38%" r="62%">
+          <stop offset="0%" stop-color="#F2C14E"/>
+          <stop offset="55%" stop-color="#C98A1B"/>
+          <stop offset="100%" stop-color="#7A4E0C"/>
+        </radialGradient>
+      </defs>
+      <rect width="400" height="260" fill="url(#cave-light)"/>
+      <!-- faint cave strata -->
+      <path d="M0 40 Q 120 58 220 34 T 400 48" stroke="#1C1305" stroke-width="22" fill="none" opacity="0.55"/>
+      <path d="M0 228 Q 150 206 260 232 T 400 218" stroke="#150E04" stroke-width="30" fill="none" opacity="0.6"/>
+      <!-- the eye -->
+      <path d="M 130 130 Q 200 74 270 130 Q 200 186 130 130 Z" fill="#FFF9EA"/>
+      <circle cx="200" cy="130" r="27" fill="url(#p-iris)"/>
+      <circle cx="200" cy="130" r="12" fill="#2A1A05"/>
+      <circle cx="191" cy="121" r="4.5" fill="#FFFFFF" opacity="0.92"/>
+      <path d="M 130 130 Q 200 74 270 130 Q 200 186 130 130 Z"
+            fill="none" stroke="#7A4E0C" stroke-width="4"/>
+      <!-- lamplight rim -->
+      <path d="M 130 130 Q 200 74 270 130" fill="none" stroke="#E9C258" stroke-width="1.6" opacity="0.7"/>
+    </svg>
+    <figcaption>Fleet Portraits, I — the eye, by lamplight.</figcaption>
+  </figure>
+
+  <h2 class="section-title">Permissions, one by one</h2>
+  <p style="max-width: 620px;">Cyclops asks for the minimum Chrome allows for its job — you will never
+  see a "read your data on all sites" warning. Each permission, and exactly why
+  it exists:</p>
+  <table class="perm-table">
+    <tbody>
+      <tr>
+        <th scope="row"><code>activeTab</code> + <code>scripting</code></th>
+        <td>Capture the tab you invoked Cyclops on — only that tab, only when
+        you click or press the shortcut.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>storage</code></th>
+        <td>Remember your format, folder and delay preferences on your device.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>clipboardWrite</code></th>
+        <td>Exists solely for the Auto-copy toggle. Writing only — Cyclops never
+        reads your clipboard.</td>
+      </tr>
+      <tr>
+        <th scope="row"><code>contextMenus</code></th>
+        <td>Adds the capture modes and quick settings to the toolbar icon's own
+        right-click menu — nowhere else.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="color: var(--text-muted); font-size: 0.92rem;">Nothing is collected or transmitted. No network requests, no analytics,
+  no third-party services. Everything — history previews included — stays on
+  your device. <a href="privacy.html">Full privacy policy</a>.</p>
+
+  <h2 class="section-title" id="known-limitations">Known limitations</h2>
+  <ul class="limitations" style="max-width: 640px; padding-left: 20px;">
+    <li>Browser-internal pages (<code>chrome://</code>, the Web Store) can't be
+    captured — that's a Chrome restriction, not a bug.</li>
+    <li>Web apps that scroll inside an inner panel instead of the page (some
+    SPAs) capture the visible area only.</li>
+    <li>Pages longer than 40,000&nbsp;px are cut at that limit (canvas limit).</li>
+    <li>Chrome allows at most 2 frame captures per second, so very long pages
+    take a few seconds — progress shows on the badge.</li>
+    <li>After a browser restart, Chrome may ask you to re-confirm folder access
+    with one click on your first save. That's a browser rule.</li>
+  </ul>
+
+  <h2 class="section-title" id="faq">Questions</h2>
+
+  <details class="faq">
+    <summary>How do I take a screenshot of an entire page in Chrome?</summary>
+    <p>Install Cyclops, click the eye in your toolbar, and the whole page —
+    including everything below the fold — is captured, stitched, and saved to
+    your folder. Or press <strong>Alt+Shift+S</strong>.</p>
+  </details>
+  <details class="faq">
+    <summary>Can it save the screenshot as a PDF?</summary>
+    <p>Yes — either as one long PDF page, or as print-ready multi-page A4.
+    PDF generation is built in; no external services are involved.</p>
+  </details>
+  <details class="faq">
+    <summary>Where do my screenshots go?</summary>
+    <p>Into the folder you picked at setup, auto-organized into date subfolders
+    like <code>2026-08-17/</code>. Files are named by site, date and time, so
+    they sort themselves.</p>
+  </details>
+  <details class="faq">
+    <summary>Does Cyclops collect any data?</summary>
+    <p>No. It makes no network requests and connects to no servers. Captures,
+    settings and history never leave your computer. The
+    <a href="privacy.html">privacy policy</a> is three paragraphs because
+    there's nothing to disclose.</p>
+  </details>
+  <details class="faq">
+    <summary>Can I edit the screenshot after capturing?</summary>
+    <p>Yes — the save page has annotation tools: pen, arrow, rectangle, four
+    colors and undo. The saved file is updated in place, so what you see is
+    what's in your folder.</p>
+  </details>
+  <details class="faq">
+    <summary>Does it handle sticky headers and long pages?</summary>
+    <p>Sticky and fixed headers are hidden from the second frame on, so they
+    don't repeat down the capture. Very long pages work up to 40,000&nbsp;px
+    (a canvas limit) — progress shows on the badge while stitching.</p>
+  </details>
+  <details class="faq">
+    <summary>How is this different from Chrome's built-in screenshot?</summary>
+    <p>Chrome's built-in capture (hidden in DevTools) takes several steps and
+    drops the file into Downloads with a generic name. Cyclops is one click,
+    saves into the folder you chose under date subfolders, names files by site
+    and time, and adds annotation, clipboard copy and PDF export.</p>
+  </details>
+  <details class="faq">
+    <summary>Is it really free?</summary>
+    <p>Yes, fully — every feature, forever. If it's been useful you can send
+    some wind into the sails on
+    <a href="https://www.patreon.com/PolytroposLab">Patreon</a>; it unlocks
+    nothing but gratitude.</p>
+  </details>
+
+  <p style="margin-top: 48px;">
+    <a class="btn primary" href="https://chromewebstore.google.com/detail/kmiemmjpanjkghmpogodpjoondbkjeoj">Get Cyclops for Chrome</a>
+  </p>
+
+  <nav class="page-nav" aria-label="On this page">
+    <a href="#how">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#known-limitations">Limitations</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://chromewebstore.google.com/detail/kmiemmjpanjkghmpogodpjoondbkjeoj">Chrome Web Store</a>
+  </nav>
+</main>
+
+<footer class="site">
+  <span>A <a href="index.html">Polytropos Lab</a> tool. <a href="privacy.html">Privacy</a></span>
+  <span class="night-link"><a href="night.html">for those sailing at night</a></span>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
